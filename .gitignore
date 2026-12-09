@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+pic/
+
+# Credentials
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+.tidy3d/
+
+# Simulation data
+*.h5
+*.hdf5
+*.log
+results/raw/
+
+# MATLAB
+*.asv
+slprj/
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+Thumbs.db
